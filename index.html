@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DHIndus Banks</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/banking.css">
+    <link rel="stylesheet" href="css/chat.css">
+    <link rel="stylesheet" href="css/apps.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-container">
+            <div class="loading-logo">
+                <div class="logo-circle">
+                    <img src="logo.jpg" alt="Darven AI Logo" class="logo-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="logo-fallback" style="display: none;">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                </div>
+                <h1>DHIndus Banks</h1>
+                        <p>Digital Banking Platform</p>
+            </div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+            <div class="loading-text">Initializing secure banking...</div>
+        </div>
+    </div>
+
+    <!-- Login Screen -->
+    <div id="login-screen" class="screen login-screen">
+        <div class="login-background">
+            <div class="particles"></div>
+            <div class="grid-overlay"></div>
+        </div>
+        
+        <div class="login-container">
+            <div class="login-card">
+                <div class="login-layout">
+                    <!-- Left Side: Header, Description, Phase Indicator -->
+                    <div class="login-left">
+                        <div class="login-header">
+                            <div class="logo-container">
+                                <div class="logo">
+                                    <img src="logo.jpg" alt="Darven AI Logo" class="logo-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                    <div class="logo-fallback" style="display: none;">
+                                        <i class="fas fa-brain"></i>
+                                    </div>
+                                </div>
+                                <h1>DHIndus Banks</h1>
+                                <p>Digital Banking Platform</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Bank Description Area -->
+                        <div class="bank-description">
+                            <h3>Welcome to DHIndus Banks</h3>
+                            <p>Your trusted partner for secure and innovative digital banking solutions. Experience seamless transactions, advanced security, and personalized financial services.</p>
+                            <div class="description-features">
+                                <div class="feature-item">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <span>256-bit Encryption</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span>24/7 Banking</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-mobile-alt"></i>
+                                    <span>Mobile First</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Phase Indicator -->
+                        <div class="login-phase-indicator">
+                            <div class="phase-step active" data-phase="1">
+                                <div class="phase-number">1</div>
+                                <div class="phase-label">Identity</div>
+                            </div>
+                            <div class="phase-line"></div>
+                            <div class="phase-step" data-phase="2">
+                                <div class="phase-number">2</div>
+                                <div class="phase-label">Credentials</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Right Side: Form Content -->
+                    <div class="login-right">
+                        <form id="login-form" class="login-form">
+
+                    <!-- Phase 1: Username and Phone -->
+                    <div class="login-phase phase-1 active" id="login-phase-1">
+                        <div class="input-group">
+                            <div class="input-container">
+                                <i class="fas fa-user"></i>
+                                <input type="text" id="username" placeholder="Username" required>
+                                <div class="input-line"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="input-group">
+                            <div class="input-container">
+                                <i class="fas fa-phone"></i>
+                                <input type="tel" id="phone" placeholder="Phone no." required>
+                                <div class="input-line"></div>
+                            </div>
+                        </div>
+                        
+                        <button type="button" class="login-btn phase-btn" id="next-phase-btn">
+                            <span class="btn-text">Continue</span>
+                            <span class="btn-icon"><i class="fas fa-arrow-right"></i></span>
+                        </button>
+                    </div>
+
+                    <!-- Phase 2: Email and Password -->
+                    <div class="login-phase phase-2" id="login-phase-2">
+                        <button type="button" class="back-phase-btn" id="back-phase-btn">
+                            <i class="fas fa-arrow-left"></i>
+                            <span>Back</span>
+                        </button>
+                        
+                        <div class="input-group">
+                            <div class="input-container">
+                                <i class="fas fa-envelope"></i>
+                                <input type="email" id="email" placeholder="Email" required>
+                                <div class="input-line"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="input-group">
+                            <div class="input-container">
+                                <i class="fas fa-lock"></i>
+                                <input type="password" id="password" placeholder="Password" required>
+                                <div class="input-line"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="login-options">
+                            <label class="checkbox-container">
+                                <input type="checkbox" id="remember">
+                                <span class="checkmark"></span>
+                                Remember me
+                            </label>
+                            <a href="#" class="forgot-password">Forgot Password?</a>
+                        </div>
+                        
+                        <button type="submit" class="login-btn">
+                            <span class="btn-text">Login</span>
+                            <span class="btn-icon"><i class="fas fa-arrow-right"></i></span>
+                        </button>
+                        </form>
+                        
+                        <div class="login-footer">
+                            <p>Secure connection established</p>
+                            <div class="security-indicator">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>256-bit encryption</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Dashboard Screen -->
+    <div id="dashboard-screen" class="screen dashboard-screen hidden">
+        <div class="dashboard-background">
+            <div class="hologram-grid"></div>
+            <div class="floating-particles"></div>
+        </div>
+        
+        <header class="dashboard-header">
+            <div class="header-left">
+                <div class="menu-toggle" id="menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <div class="logo-small">
+                    <img src="logo.jpg" alt="Darven AI Logo" class="logo-image-small" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="logo-fallback" style="display: none;">
+                    <i class="fas fa-brain"></i>
+                    </div>
+                </div>
+                <h2>DHIndus Banks</h2>
+            </div>
+            
+            <div class="header-center">
+                <div class="status-indicator">
+                    <div class="status-dot"></div>
+                    <span>Secure Connection</span>
+                </div>
+            </div>
+            
+            <div class="header-right">
+                <div class="user-info">
+                    <div class="user-avatar">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <span class="username" id="display-username">Customer</span>
+                </div>
+                <div class="system-time" id="system-time"></div>
+                <button class="logout-btn" id="logout-btn" title="Logout">
+                    <i class="fas fa-sign-out-alt"></i>
+                </button>
+            </div>
+        </header>
+        
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h3>Navigation</h3>
+            </div>
+            
+            <ul class="nav-menu">
+                <li class="nav-item active" data-screen="dashboard">
+                    <i class="fas fa-home"></i>
+                    <span>Dashboard</span>
+                </li>
+                <li class="nav-item" data-screen="transactions">
+                    <i class="fas fa-exchange-alt"></i>
+                    <span>Transactions</span>
+                </li>
+                <li class="nav-item" data-screen="transfer">
+                    <i class="fas fa-paper-plane"></i>
+                    <span>Transfer Money</span>
+                </li>
+                <li class="nav-item" data-screen="accounts">
+                    <i class="fas fa-wallet"></i>
+                    <span>Accounts</span>
+                </li>
+                <li class="nav-item" data-screen="chat">
+                    <i class="fas fa-comments"></i>
+                    <span>Banking Assistant</span>
+                </li>
+                <li class="nav-item" data-screen="apps">
+                    <i class="fas fa-th-large"></i>
+                    <span>Services</span>
+                </li>
+                <li class="nav-item">
+                    <i class="fas fa-cog"></i>
+                    <span>Settings</span>
+                </li>
+            </ul>
+        </nav>
+        
+        <main class="dashboard-content">
+            <div class="dashboard-grid">
+                <!-- Account Balance Widget -->
+                <div class="widget account-balance">
+                    <div class="widget-header">
+                        <h3>Account Balance</h3>
+                        <i class="fas fa-wallet"></i>
+                    </div>
+                    <div class="widget-content">
+                        <div class="balance-display">
+                            <div class="balance-amount" id="account-balance">₹125,450.00</div>
+                            <div class="balance-label">Available Balance</div>
+                            <div class="account-number">Account: ****1234</div>
+                        </div>
+                        <div class="balance-actions">
+                            <button class="balance-btn" data-action="transfer">
+                                <i class="fas fa-paper-plane"></i>
+                                <span>Transfer</span>
+                            </button>
+                            <button class="balance-btn" data-action="deposit">
+                                <i class="fas fa-plus-circle"></i>
+                                <span>Deposit</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Quick Banking Actions -->
+                <div class="widget quick-actions">
+                    <div class="widget-header">
+                        <h3>Quick Actions</h3>
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <div class="widget-content">
+                        <div class="action-grid">
+                            <button class="action-btn" data-action="transfer">
+                                <i class="fas fa-exchange-alt"></i>
+                                <span>Transfer</span>
+                            </button>
+                            <button class="action-btn" data-action="pay-bills">
+                                <i class="fas fa-file-invoice-dollar"></i>
+                                <span>Pay Bills</span>
+                            </button>
+                            <button class="action-btn" data-action="cards">
+                                <i class="fas fa-credit-card"></i>
+                                <span>Cards</span>
+                            </button>
+                            <button class="action-btn" data-action="loans">
+                                <i class="fas fa-hand-holding-usd"></i>
+                                <span>Loans</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Recent Transactions -->
+                <div class="widget recent-transactions">
+                    <div class="widget-header">
+                        <h3>Recent Transactions</h3>
+                        <i class="fas fa-history"></i>
+                    </div>
+                    <div class="widget-content">
+                        <div class="transaction-list" id="recent-transactions">
+                            <div class="transaction-item">
+                                <div class="transaction-icon income">
+                                    <i class="fas fa-arrow-down"></i>
+                                </div>
+                                <div class="transaction-details">
+                                    <span class="transaction-title">Salary Credit</span>
+                                    <span class="transaction-date">Today, 10:30 AM</span>
+                                </div>
+                                <div class="transaction-amount income">+₹45,000.00</div>
+                            </div>
+                            <div class="transaction-item">
+                                <div class="transaction-icon expense">
+                                    <i class="fas fa-arrow-up"></i>
+                                </div>
+                                <div class="transaction-details">
+                                    <span class="transaction-title">Electricity Bill</span>
+                                    <span class="transaction-date">Yesterday, 2:15 PM</span>
+                                </div>
+                                <div class="transaction-amount expense">-₹2,500.00</div>
+                            </div>
+                            <div class="transaction-item">
+                                <div class="transaction-icon expense">
+                                    <i class="fas fa-shopping-cart"></i>
+                                </div>
+                                <div class="transaction-details">
+                                    <span class="transaction-title">Online Purchase</span>
+                                    <span class="transaction-date">2 days ago</span>
+                                </div>
+                                <div class="transaction-amount expense">-₹1,250.00</div>
+                            </div>
+                            <div class="transaction-item">
+                                <div class="transaction-icon income">
+                                    <i class="fas fa-gift"></i>
+                                </div>
+                                <div class="transaction-details">
+                                    <span class="transaction-title">Refund Received</span>
+                                    <span class="transaction-date">3 days ago</span>
+                                </div>
+                                <div class="transaction-amount income">+₹850.00</div>
+                            </div>
+                        </div>
+                        <button class="view-all-btn" data-screen="transactions">View All Transactions</button>
+                    </div>
+                </div>
+                
+                <!-- Account Summary -->
+                <div class="widget account-summary">
+                    <div class="widget-header">
+                        <h3>Account Summary</h3>
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+                    <div class="widget-content">
+                        <div class="summary-grid">
+                            <div class="summary-item">
+                                <span class="summary-label">Savings Account</span>
+                                <span class="summary-value">₹125,450.00</span>
+                            </div>
+                            <div class="summary-item">
+                                <span class="summary-label">Fixed Deposits</span>
+                                <span class="summary-value">₹500,000.00</span>
+                            </div>
+                            <div class="summary-item">
+                                <span class="summary-label">Credit Cards</span>
+                                <span class="summary-value">-₹15,230.00</span>
+                            </div>
+                            <div class="summary-item">
+                                <span class="summary-label">Loans</span>
+                                <span class="summary-value">-₹250,000.00</span>
+                            </div>
+                            <div class="summary-item total">
+                                <span class="summary-label">Net Worth</span>
+                                <span class="summary-value">₹360,220.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <!-- -----------------------------------Needed code----------------------------------- -->
+
+    <div id="chat-screen" class="screen chat-screen hidden">
+        <div class="chat-background">
+            <div class="chat-particles"></div>
+        </div>
+        
+        <header class="chat-header">
+            <div class="chat-header-left">
+                <button class="back-btn" data-screen="dashboard">
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+                <div class="chat-title">
+                    <div class="ai-avatar">
+                        <img src="logo.jpg" alt="Darven AI Avatar" class="avatar-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="logo-fallback" style="display: none;">
+                        <i class="fas fa-brain"></i>
+                        </div>
+                    </div>
+                    <div class="chat-info">
+                        <h3>Banking Assistant</h3>
+                        <span class="status">Online</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="chat-header-right">
+                <button class="chat-btn" id="clear-chat">
+                    <i class="fas fa-trash"></i>
+                </button>
+                <button class="chat-btn" id="export-chat">
+                    <i class="fas fa-download"></i>
+                </button>
+                <button class="chat-btn" id="settings-chat">
+                    <i class="fas fa-cog"></i>
+                </button>
+            </div>
+        </header>
+        
+        <div class="chat-container">
+            <div class="chat-messages" id="chat-messages">
+                <div class="message ai-message">
+                    <div class="message-avatar">
+                        <img src="logo.jpg" alt="Banking Assistant" class="avatar-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="logo-fallback" style="display: none;">
+                        <i class="fas fa-university"></i>
+                        </div>
+                    </div>
+                    <div class="message-content">
+                        <div class="message-text">
+                            Hello! I'm your Banking Assistant. I can help you with account inquiries, transfers, bill payments, and more. How can I assist you today?
+                        </div>
+                        <div class="message-time">Just now</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="chat-input-container">
+                <div class="chat-input-wrapper">
+                    <textarea id="chat-input" placeholder="Type your message..." rows="1"></textarea>
+                    <div class="chat-input-actions">
+                        <button class="input-btn" id="voice-input">
+                            <i class="fas fa-microphone"></i>
+                        </button>
+                        <button class="input-btn" id="attach-file">
+                            <i class="fas fa-paperclip"></i>
+                        </button>
+                        <button class="send-btn" id="send-message">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Transactions Screen -->
+    <div id="transactions-screen" class="screen transactions-screen hidden">
+        <div class="transactions-background">
+            <div class="transactions-particles"></div>
+        </div>
+        
+        <header class="transactions-header">
+            <div class="transactions-header-left">
+                <button class="back-btn" data-screen="dashboard">
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+                <h2>Transaction History</h2>
+            </div>
+            
+            <div class="transactions-filter">
+                <select id="transaction-filter" class="filter-select">
+                    <option value="all">All Transactions</option>
+                    <option value="income">Income</option>
+                    <option value="expense">Expenses</option>
+                    <option value="transfer">Transfers</option>
+                </select>
+                <input type="date" id="transaction-date-filter" class="date-filter">
+            </div>
+        </header>
+        
+        <div class="transactions-container">
+            <div class="transactions-list" id="transactions-list">
+                <!-- Transactions will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Transfer Money Screen -->
+    <div id="transfer-screen" class="screen transfer-screen hidden">
+        <div class="transfer-background">
+            <div class="transfer-particles"></div>
+        </div>
+        
+        <header class="transfer-header">
+            <div class="transfer-header-left">
+                <button class="back-btn" data-screen="dashboard">
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+                <h2>Transfer Money</h2>
+            </div>
+        </header>
+        
+        <div class="transfer-container">
+            <div class="transfer-form-container">
+                <form id="transfer-form" class="transfer-form">
+                    <div class="form-group">
+                        <label>From Account</label>
+                        <select id="from-account" class="form-input" required>
+                            <option value="savings">Savings Account (****1234) - ₹125,450.00</option>
+                            <option value="current">Current Account (****5678) - ₹45,000.00</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>To Account</label>
+                        <input type="text" id="to-account" class="form-input" placeholder="Enter account number or IFSC" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Beneficiary Name</label>
+                        <input type="text" id="beneficiary-name" class="form-input" placeholder="Enter beneficiary name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Amount (₹)</label>
+                        <input type="number" id="transfer-amount" class="form-input" placeholder="0.00" min="1" step="0.01" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Remarks</label>
+                        <input type="text" id="transfer-remarks" class="form-input" placeholder="Optional remarks">
+                    </div>
+                    
+                    <button type="submit" class="transfer-submit-btn">
+                        <i class="fas fa-paper-plane"></i>
+                        <span>Transfer Money</span>
+                    </button>
+                </form>
+            </div>
+            
+            <div class="transfer-info">
+                <h3>Quick Transfer</h3>
+                <div class="quick-beneficiaries">
+                    <div class="beneficiary-card">
+                        <div class="beneficiary-avatar">JD</div>
+                        <div class="beneficiary-info">
+                            <span class="beneficiary-name">John Doe</span>
+                            <span class="beneficiary-account">****9876</span>
+                        </div>
+                        <button class="quick-transfer-btn" data-account="****9876" data-name="John Doe">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                    <div class="beneficiary-card">
+                        <div class="beneficiary-avatar">JS</div>
+                        <div class="beneficiary-info">
+                            <span class="beneficiary-name">Jane Smith</span>
+                            <span class="beneficiary-account">****5432</span>
+                        </div>
+                        <button class="quick-transfer-btn" data-account="****5432" data-name="Jane Smith">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Accounts Screen -->
+    <div id="accounts-screen" class="screen accounts-screen hidden">
+        <div class="accounts-background">
+            <div class="accounts-particles"></div>
+        </div>
+        
+        <header class="accounts-header">
+            <div class="accounts-header-left">
+                <button class="back-btn" data-screen="dashboard">
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+                <h2>My Accounts</h2>
+            </div>
+        </header>
+        
+        <div class="accounts-container">
+            <div class="accounts-grid">
+                <div class="account-card">
+                    <div class="account-card-header">
+                        <h3>Savings Account</h3>
+                        <span class="account-type">Primary</span>
+                    </div>
+                    <div class="account-card-body">
+                        <div class="account-number">****1234</div>
+                        <div class="account-balance">₹125,450.00</div>
+                        <div class="account-status">Active</div>
+                    </div>
+                    <div class="account-card-actions">
+                        <button class="account-action-btn">View Details</button>
+                        <button class="account-action-btn">Statement</button>
+                    </div>
+                </div>
+                
+                <div class="account-card">
+                    <div class="account-card-header">
+                        <h3>Current Account</h3>
+                        <span class="account-type">Business</span>
+                    </div>
+                    <div class="account-card-body">
+                        <div class="account-number">****5678</div>
+                        <div class="account-balance">₹45,000.00</div>
+                        <div class="account-status">Active</div>
+                    </div>
+                    <div class="account-card-actions">
+                        <button class="account-action-btn">View Details</button>
+                        <button class="account-action-btn">Statement</button>
+                    </div>
+                </div>
+                
+                <div class="account-card">
+                    <div class="account-card-header">
+                        <h3>Fixed Deposit</h3>
+                        <span class="account-type">Investment</span>
+                    </div>
+                    <div class="account-card-body">
+                        <div class="account-number">FD-001234</div>
+                        <div class="account-balance">₹500,000.00</div>
+                        <div class="account-status">Matures in 180 days</div>
+                    </div>
+                    <div class="account-card-actions">
+                        <button class="account-action-btn">View Details</button>
+                        <button class="account-action-btn">Renew</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="apps-screen" class="screen apps-screen hidden">
+        <div class="apps-background">
+            <div class="apps-grid-overlay"></div>
+        </div>
+        
+        <header class="apps-header">
+            <div class="apps-header-left">
+                <button class="back-btn" data-screen="dashboard">
+                    <i class="fas fa-arrow-left"></i>
+                </button>
+                <h2>Banking Services</h2>
+            </div>
+            
+            <div class="apps-search">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Search services..." id="apps-search">
+            </div>
+        </header>
+        
+        <div class="apps-container">
+            <div class="apps-categories">
+                <button class="category-btn active" data-category="all">All</button>
+                <button class="category-btn" data-category="payments">Payments</button>
+                <button class="category-btn" data-category="cards">Cards</button>
+                <button class="category-btn" data-category="loans">Loans</button>
+                <button class="category-btn" data-category="investments">Investments</button>
+            </div>
+            
+            <div class="apps-grid" id="apps-grid">
+                <!---------------------- Pay Bills --------------------------->
+                <div class="app-card" data-category="payments" data-app="pay-bills">
+                    <div class="app-icon">
+                        <i class="fas fa-file-invoice-dollar"></i>
+                    </div>
+                    <div class="app-info">
+                        <h3>Pay Bills</h3>
+                        <p>Utility Bills & Services</p>
+                    </div>
+                    <div class="app-status">
+                        <span class="status-badge">Available</span>
+                    </div>
+                </div>
+                
+                <!------------------------------------------------ Credit Cards ----------------------->
+                <div class="app-card" data-category="cards" data-app="credit-cards">
+                    <div class="app-icon">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <div class="app-info">
+                        <h3>Credit Cards</h3>
+                        <p>Manage Your Cards</p>
+                    </div>
+                    <div class="app-status">
+                        <span class="status-badge">Available</span>
+                    </div>
+                </div>
+                
+                <!--------------------------------------------- Loans ------------------------------->
+                <div class="app-card" data-category="loans" data-app="loans">
+                    <div class="app-icon">
+                        <i class="fas fa-hand-holding-usd"></i>
+                    </div>
+                    <div class="app-info">
+                        <h3>Loans</h3>
+                        <p>Apply & Manage Loans</p>
+                    </div>
+                    <div class="app-status">
+                        <span class="status-badge">Available</span>
+                    </div>
+                </div>
+                
+                <!----------------------------------- Investments --------------------------------------->
+                <div class="app-card" data-category="investments" data-app="investments">
+                    <div class="app-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="app-info">
+                        <h3>Investments</h3>
+                        <p>Mutual Funds & More</p>
+                    </div>
+                    <div class="app-status">
+                        <span class="status-badge">Available</span>
+                    </div>
+                </div>
+                
+                <!---------------------------------------- Insurance --------------------------------------->
+                <div class="app-card" data-category="investments" data-app="insurance">
+                    <div class="app-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="app-info">
+                        <h3>Insurance</h3>
+                        <p>Life & Health Insurance</p>
+                    </div>
+                    <div class="app-status">
+                        <span class="status-badge">Available</span>
+                    </div>
+                </div>
+                
+                <!---------------------------------------------------- Recharge ---------------------------->
+                <div class="app-card" data-category="payments" data-app="recharge">
+                    <div class="app-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="app-info">
+                        <h3>Recharge</h3>
+                        <p>Mobile & DTH Recharge</p>
+                    </div>
+                    <div class="app-status">
+                        <span class="status-badge">Available</span>
+                    </div>
+                </div>
+                
+                <!------------------------------------------------------ Tax Payment -------------------------------------->  
+                <div class="app-card" data-category="payments" data-app="tax">
+                    <div class="app-icon">
+                        <i class="fas fa-receipt"></i>
+                    </div>
+                    <div class="app-info">
+                        <h3>Tax Payment</h3>
+                        <p>Income Tax & GST</p>
+                    </div>
+                    <div class="app-status">
+                        <span class="status-badge">Available</span>
+                    </div>
+                </div>
+                
+                <!---------------------------------------- Request Checkbook --------------------------------------->
+                <div class="app-card" data-category="payments" data-app="checkbook">
+                    <div class="app-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="app-info">
+                        <h3>Request Checkbook</h3>
+                        <p>Order New Checkbook</p>
+                    </div>
+                    <div class="app-status">
+                        <span class="status-badge">Available</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- App Windows Container -->
+    <div id="app-windows" class="app-windows-container"></div>
+    
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/login.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script src="js/banking.js"></script>
+    <script src="js/chat.js"></script>
+    <script src="js/apps.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html> 
